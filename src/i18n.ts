@@ -1,5 +1,6 @@
 export const en = {
   language: 'Language',
+  darkMode: 'Switch to dark mode', lightMode: 'Switch to light mode',
   tagline: 'A moment worth the wait', configuration: 'Configuration', participants: 'Participants / numbers',
   participantHint: 'Enter numbers, separated by commas, spaces or new lines', entered: 'entered', unique: 'unique', remaining: 'remaining', duplicates: 'duplicates removed',
   range: 'Generate range', from: 'From', to: 'To', width: 'Width', optional: 'Optional', generate: 'Generate',
@@ -27,6 +28,7 @@ export const en = {
 export type Key = keyof typeof en
 export const my: Record<Key, string> = {
   language: 'ဘာသာစကား',
+  darkMode: 'အမှောင်ပုံစံသို့ ပြောင်းရန်', lightMode: 'အလင်းပုံစံသို့ ပြောင်းရန်',
   tagline: 'စောင့်မျှော်ရကျိုးနပ်သော အခိုက်အတန့်', configuration: 'မဲနှိုက်ရန် ပြင်ဆင်မှု', participants: 'ပါဝင်မည့် နံပါတ်များ',
   participantHint: 'နံပါတ်များကို ကော်မာ၊ နေရာလွတ် သို့မဟုတ် စာကြောင်းသစ်ဖြင့် ခွဲထည့်ပါ', entered: 'ထည့်သွင်းမှု', unique: 'မတူညီသော နံပါတ်', remaining: 'ကျန်ရှိမှု', duplicates: 'ထပ်နေသော နံပါတ်များကို ဖယ်ထားသည်',
   range: 'နံပါတ်အပိုင်းအခြား ထုတ်ရန်', from: 'အစ', to: 'အဆုံး', width: 'ဂဏန်းအရှည်', optional: 'မထည့်လည်းရသည်', generate: 'ထုတ်ရန်',
