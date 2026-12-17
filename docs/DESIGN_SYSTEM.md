@@ -6,4 +6,4 @@ Light mode uses an off-white page, white panels, charcoal text, a pale lavender 
 
 Geist is self-hosted for Latin text; system Myanmar fonts provide Unicode shaping. The display number uses tabular numerals. Controls have visible focus outlines and touch-friendly sizes. Reduced-motion preferences suppress the reveal transition.
 
-The number area shows four quiet empty slots before a draw. During drawing it shows the changing identifier; after selection it reveals the winner with a small violet underline. Long identifiers use smaller type and wrap without clipping. The slots and winner accent have matching light and dark treatments.
+The number area is hidden before a draw, leaving a clear status and primary action. During drawing it shows the changing identifier; after selection it reveals the winner with a small violet underline. Long identifiers use smaller type and wrap without clipping in both light and dark modes.

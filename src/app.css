@@ -532,7 +532,9 @@ html[data-theme="dark"] .icon-button:hover, html[data-theme="dark"] .stage-fulls
 .stage-only .stage, .stage:fullscreen { width: 100vw; height: 100svh; min-height: 0; border: 0; border-radius: 0; }
 .stage-only .stage-number, .stage:fullscreen .stage-number { font-size: clamp(74px, 15vw, 220px); }
 
-/* Number display: clear empty slots, then a restrained winner reveal. */
+/* Number display appears only while drawing or showing a winner. */
+.stage.idle .stage-status { margin-bottom: 0; }
+.stage.idle .stage-actions { margin-top: 24px; }
 .stage-number {
   position: relative;
   width: 100%;
@@ -542,24 +544,6 @@ html[data-theme="dark"] .icon-button:hover, html[data-theme="dark"] .stage-fulls
   justify-content: center;
   padding: 6px 10px 16px;
   font-variant-numeric: tabular-nums;
-}
-.number-placeholder { display: flex; justify-content: center; gap: clamp(7px, 1.3vw, 15px); width: 100%; }
-.number-placeholder > span {
-  position: relative;
-  width: clamp(47px, 5.3vw, 74px);
-  height: clamp(63px, 7.2vw, 96px);
-  border: 1px solid #dcd0f5;
-  border-radius: 16px;
-  background: #ffffffa8;
-  box-shadow: inset 0 1px #fff, 0 8px 22px #7656b414;
-}
-.number-placeholder > span::after {
-  content: "";
-  position: absolute;
-  left: 31%; right: 31%; bottom: 26%;
-  height: 3px;
-  border-radius: 99px;
-  background: #c0afe4;
 }
 .number-value { display: block; max-width: 100%; max-height: min(32svh, 220px); overflow-x: hidden; overflow-y: auto; overflow-wrap: anywhere; text-align: center; scrollbar-width: thin; }
 .stage-number.number-medium { font-size: clamp(48px, 6vw, 90px); letter-spacing: -.04em; }
@@ -576,12 +560,9 @@ html[data-theme="dark"] .icon-button:hover, html[data-theme="dark"] .stage-fulls
   transform: translateX(-50%);
   box-shadow: 0 0 20px #8b63eb88;
 }
-html[data-theme="dark"] .number-placeholder > span { border-color: #665082; background: #493d5da8; box-shadow: inset 0 1px #ffffff18, 0 8px 22px #100b222e; }
-html[data-theme="dark"] .number-placeholder > span::after { background: #a493c6; }
 html[data-theme="dark"] .stage.completed .stage-number::after { background: #bc9afb; box-shadow: 0 0 20px #bc9afb99; }
 @media (max-width: 760px) {
   .stage-number { min-height: 94px; padding-bottom: 10px; }
-  .number-placeholder > span { width: clamp(42px, 12vw, 56px); height: clamp(55px, 15vw, 72px); border-radius: 12px; }
   .stage-number.number-medium { font-size: clamp(36px, 9vw, 62px); }
   .stage-number.number-long { font-size: clamp(22px, 6vw, 42px); }
 }
