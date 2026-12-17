@@ -426,7 +426,7 @@ button:disabled { cursor: not-allowed; }
 .config-panel > .section-block:first-of-type { padding-top: 22px; }
 .config-panel > .section-block:first-of-type .field-label { font-size: 15px; letter-spacing: 0; }
 .section-block { padding: 18px 0; }
-.participant-input { min-height: 134px; }
+.participant-input { height: 140px; min-height: 140px; max-height: 300px; field-sizing: fixed; overflow-y: auto; }
 .participant-stats { background: #f6f5ff; }
 .stage {
   grid-column: 2;
