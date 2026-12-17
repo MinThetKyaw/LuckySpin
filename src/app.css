@@ -561,7 +561,7 @@ html[data-theme="dark"] .icon-button:hover, html[data-theme="dark"] .stage-fulls
   border-radius: 99px;
   background: #c0afe4;
 }
-.number-value { display: block; max-width: 100%; overflow-wrap: anywhere; text-align: center; }
+.number-value { display: block; max-width: 100%; max-height: min(32svh, 220px); overflow-x: hidden; overflow-y: auto; overflow-wrap: anywhere; text-align: center; scrollbar-width: thin; }
 .stage-number.number-medium { font-size: clamp(48px, 6vw, 90px); letter-spacing: -.04em; }
 .stage-number.number-long { font-size: clamp(26px, 3.8vw, 60px); letter-spacing: -.025em; }
 .stage.completed .stage-number::after {
